@@ -1,0 +1,9 @@
+node_modules/
+build/
+.lock-waf*
+.waf*/
+*.pbw
+*.elf
+*.bin
+*.map
+.DS_Store
